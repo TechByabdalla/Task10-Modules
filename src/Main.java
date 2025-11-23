@@ -16,5 +16,10 @@ public class Main {
         Student s2 = new Student("Abdirahman Majidho", "24/8934/BSSE");
         Student s3 = new Student("Yusuf Gani", "23/1494/BIT");
 
+        System.out.println("\n Information About Course-management ( second module ) : \n");
+        s1.displayStudentInfo();
+        s2.displayStudentInfo();
+        s3.displayStudentInfo();
+
     }
 }
