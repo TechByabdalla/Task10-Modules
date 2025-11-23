@@ -8,4 +8,7 @@ public class Student {
         this.studentName = studentName;
         this.regNumber = regNumber;
     }
+    public void displayStudentInfo() {
+        System.out.println("Student name: " + studentName + " , RegNumber: " + regNumber);
+    }
 }
