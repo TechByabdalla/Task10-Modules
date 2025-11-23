@@ -1,3 +1,4 @@
+import courses.Course;
 import management.Faculty;
 import management.Student;
 
@@ -20,6 +21,12 @@ public class Main {
         s1.displayStudentInfo();
         s2.displayStudentInfo();
         s3.displayStudentInfo();
+
+        Course java = new Course("Java", 300);
+
+        java.displayCourseInfo();
+
+
 
     }
 }
