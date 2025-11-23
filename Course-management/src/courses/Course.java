@@ -8,4 +8,8 @@ public class Course {
         this.courseName = courseName;
         this.Fees = Fees;
     }
+
+    public void displayCourseInfo() {
+        System.out.println("Course Name : " + courseName + " , The fees per/semester: " + Fees);
+    }
 }
