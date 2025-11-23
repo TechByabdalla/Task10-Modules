@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Course-management/Course-management.iml" filepath="$PROJECT_DIR$/Course-management/Course-management.iml" />
+      <module fileurl="file://$PROJECT_DIR$/IUEA-management/IUEA-management.iml" filepath="$PROJECT_DIR$/IUEA-management/IUEA-management.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Task10-Modules.iml" filepath="$PROJECT_DIR$/Task10-Modules.iml" />
+    </modules>
+  </component>
+</project>
